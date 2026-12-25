@@ -118,7 +118,7 @@ export function namazAdimlari(b) {
     }
     e('ruku', 'Rükû', r, { kez: 3, zikir: ['Sübhâne rabbiyel azîm', 'سُبْحَانَ رَبِّيَ الْعَظِيمِ', 'Yüce Rabbim her eksiklikten uzaktır.'], durus: 'ruku', not: '"Allâhü ekber" diyerek eğil.' });
     tesbih(r, 'ruku', 10, { durus: 'ruku' });
-    e('kavme', 'Doğrulma', r, { zikir: ['Semiallâhü limen hamideh. Rabbenâ lekel hamd', 'سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ', 'Allah kendisine hamd edeni işitir. Rabbimiz, hamd sanadır.'], not: b.cemaat ? 'İlk sözü imam söyler, sen "Rabbenâ lekel hamd" de. Dik dur, kolların yanında olsun.' : 'Dik dur, kolların yanında olsun.' });
+    e('kavme', 'Doğrulma', r, { zikir: ['Semiallâhü limen hamideh. Rabbenâ ve lekel hamd', 'سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ رَبَّنَا وَلَكَ الْحَمْدُ', 'Allah kendisine hamd edeni işitir. Rabbimiz, hamd sanadır.'], not: b.cemaat ? 'İlk sözü imam söyler, sen "Rabbenâ ve lekel hamd" de. Dik dur, kolların yanında olsun.' : 'Dik dur, kolların yanında olsun. Kısaca "Rabbenâ lekel hamd" da denir.' });
     tesbih(r, 'kavme', 10);
     const secde = n => e('secde', `${n}. secde`, r, { kez: 3, zikir: ['Sübhâne rabbiyel a\'lâ', 'سُبْحَانَ رَبِّيَ الْأَعْلَى', 'En yüce Rabbim her eksiklikten uzaktır.'], durus: 'secde', not: '"Allâhü ekber" diyerek secdeye var. Alnın ve burnun yere değsin.' });
     secde(1); tesbih(r, 'secde', 10, { durus: 'secde' });

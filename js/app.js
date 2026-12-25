@@ -10,7 +10,7 @@ import sure from './views/sure.js';
 import araclar from './views/tools.js';
 import ayarlar from './views/settings.js';
 
-export const SURUM = '1.3.0 (26.12.2026)';
+export const SURUM = '1.3.1 (26.12.2026)';
 const MENU = [['', 'Ana Sayfa', 'ev', home], ['abdest', 'Abdest', 'damla', abdest], ['namaz', 'Namaz', 'kubbe', namaz], ['sure', 'Sure', 'kitap', sure], ['araclar', 'Araçlar', 'canta', araclar]];
 const DOSYA = { abdest: 'abdest', namaz: 'namaz', diger: 'namaz-diger', sure: 'sure-dua', esma: 'esma', ayetler: 'ayetler', dersler: 'dersler', dini: 'dini-gunler', ses: 'ses', iller: 'iller' };
 const kok = document.getElementById('app'), nav = document.querySelector('.nav');
