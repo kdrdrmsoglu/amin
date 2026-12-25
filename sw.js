@@ -1,8 +1,8 @@
 // Dosyalardan biri değişince SURUM artırılmalıdır; yoksa eski kopya açılır.
-const SURUM = 'amin-1.2.1';
+const SURUM = 'amin-1.3.0';
 const SESLER = 'amin-ses-2'; // sesler büyük olduğu için ayrı saklanır; ses dosyaları değişirse bu ad artırılır
 const KISILER = ['kiz', 'erkekcocuk', 'kadin', 'erkek'];
-const CIZIMLER = ['niyet', 'tekbir', 'kiyam', 'ruku', 'secde', 'oturus', 'selam-sag', 'selam-sol', 'ayakta-sag', 'ayakta-sol', 'a-niyet', 'a-eller', 'a-agiz', 'a-burun', 'a-yuz', 'a-kollar', 'a-bas', 'a-kulak', 'a-ayak', 'profil', 'yuz'];
+const CIZIMLER = ['niyet', 'tekbir', 'kiyam', 'ruku', 'secde', 'oturus', 'selam-sag', 'selam-sol', 'ayakta-sag', 'ayakta-sol', 'a-niyet', 'a-sag-el', 'a-sol-el', 'a-agiz', 'a-burun', 'a-yuz', 'a-sag-kol', 'a-sol-kol', 'a-bas', 'a-kulak', 'a-boyun', 'a-sag-ayak', 'a-sol-ayak', 'profil', 'yuz'];
 const DOSYALAR = [
   './', 'index.html', 'manifest.json',
   'css/theme.css', 'css/layout.css', 'css/components.css',

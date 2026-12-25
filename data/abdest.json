@@ -8,9 +8,15 @@
    "kucuk": "\"Niyet ettim abdest almaya\" diyebilirsin."
   },
   {
-   "b": "Eller",
-   "g": "eller",
-   "t": "Ellerini bileklerine kadar yıka. Parmak aralarını da ov.",
+   "b": "Sağ el",
+   "g": "sag-el",
+   "t": "Önce sağ elini bileğine kadar yıka. Parmak aralarını da ov.",
+   "n": 3
+  },
+  {
+   "b": "Sol el",
+   "g": "sol-el",
+   "t": "Sonra sol elini bileğine kadar yıka. Parmak aralarını da ov.",
    "n": 3
   },
   {
@@ -33,9 +39,16 @@
    "farz": 1
   },
   {
-   "b": "Kollar",
-   "g": "kollar",
-   "t": "Önce sağ, sonra sol kolunu dirseklerinle birlikte yıka.",
+   "b": "Sağ kol",
+   "g": "sag-kol",
+   "t": "Sağ kolunu parmak uçlarından başlayıp dirseğinle birlikte yıka.",
+   "n": 3,
+   "farz": 1
+  },
+  {
+   "b": "Sol kol",
+   "g": "sol-kol",
+   "t": "Sol kolunu parmak uçlarından başlayıp dirseğinle birlikte yıka.",
    "n": 3,
    "farz": 1
   },
@@ -48,15 +61,28 @@
    "kadin": "Elini başörtünün altından saçına değdirerek mesh et. Örtünün üzerinden mesh olmaz."
   },
   {
-   "b": "Kulaklar ve boyun",
+   "b": "Kulaklar",
    "g": "kulak",
-   "t": "Islak parmaklarınla kulaklarının içini ve arkasını, sonra ellerinin dışıyla boynunu mesh et.",
+   "t": "Islak parmaklarınla kulaklarının içini, başparmaklarınla arkasını mesh et.",
    "n": 1
   },
   {
-   "b": "Ayaklar",
-   "g": "ayak",
-   "t": "Önce sağ, sonra sol ayağını topuklarınla birlikte yıka. Parmak aralarını unutma.",
+   "b": "Boyun",
+   "g": "boyun",
+   "t": "Ellerinin dışıyla boynunun arkasını mesh et. Boğazını mesh etme.",
+   "n": 1
+  },
+  {
+   "b": "Sağ ayak",
+   "g": "sag-ayak",
+   "t": "Sağ ayağını topuğunla birlikte yıka. Parmak aralarını unutma.",
+   "n": 3,
+   "farz": 1
+  },
+  {
+   "b": "Sol ayak",
+   "g": "sol-ayak",
+   "t": "Sol ayağını topuğunla birlikte yıka. Parmak aralarını unutma.",
    "n": 3,
    "farz": 1
   }

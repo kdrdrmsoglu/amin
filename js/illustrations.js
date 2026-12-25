@@ -2,12 +2,12 @@
 import { el } from './ui.js';
 const YOL = 'assets/illustrations/';
 const DURUS_AD = { niyet: 'Ayakta niyet', tekbir: 'Tekbir alırken', kiyam: 'Ayakta, eller bağlı', ruku: 'Rükûda, eller dizlerde', kavme: 'Rükûdan doğrulmuş', celse: 'İki secde arasında otururken', secde: 'Secdede', oturus: 'Oturuşta, eller dizlerin üstünde', 'selam-sag': 'Otururken sağa selam verirken', 'selam-sol': 'Otururken sola selam verirken', 'ayakta-sag': 'Ayakta sağa selam verirken', 'ayakta-sol': 'Ayakta sola selam verirken' };
-const ABDEST_AD = { niyet: 'Niyet ederken', eller: 'Ellerini yıkarken', agiz: 'Ağzına su verirken', burun: 'Burnuna su verirken', yuz: 'Yüzünü yıkarken', kollar: 'Kolunu yıkarken', bas: 'Başını mesh ederken', kulak: 'Kulaklarını mesh ederken', ayak: 'Ayaklarını yıkarken' };
+const ABDEST_AD = { niyet: 'Niyet ederken', 'sag-el': 'Sağ elini yıkarken', 'sol-el': 'Sol elini yıkarken', agiz: 'Ağzına su verirken', burun: 'Burnuna su verirken', yuz: 'Yüzünü yıkarken', 'sag-kol': 'Sağ kolunu yıkarken', 'sol-kol': 'Sol kolunu yıkarken', bas: 'Başını mesh ederken', kulak: 'Kulaklarını mesh ederken', boyun: 'Boynunu mesh ederken', 'sag-ayak': 'Sağ ayağını yıkarken', 'sol-ayak': 'Sol ayağını yıkarken' };
 const resim = (ad, alt, en, boy, x = {}) => el('img', { src: `${YOL}${ad}.webp`, alt, width: en, height: boy, decoding: 'async', ...x });
 const poz = p => ({ kavme: 'niyet', celse: 'oturus' })[p] ?? p;
 
 export const namazCiz = (tip, p) => resim(`${tip}-${poz(p)}`, DURUS_AD[p], 700, 620);
-export const abdestCiz = (tip, g) => resim(`${tip}-a-${g}`, ABDEST_AD[g], 700, 620);
+export const abdestCiz = (tip, g) => resim(`${tip}-a-${g}`, ABDEST_AD[g], 840, 744, { class: 'sahne' });
 export const profilCiz = tip => resim(`${tip}-profil`, '', 210, 260);
 export const yuzCiz = tip => resim(`${tip}-yuz`, '', 40, 40, { class: 'yuz' });
 export const onYukle = (tip, ad) => { new Image().src = `${YOL}${tip}-${poz(ad)}.webp`; };

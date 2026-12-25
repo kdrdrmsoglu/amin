@@ -21,11 +21,11 @@ export default function abdest([sekme = 'adim', no], { abdest: V }) {
   }
   const A = V.abdest, i = Math.min(A.length, Math.max(1, parseInt(no, 10) || 1)) - 1, a = A[i], son = i === A.length - 1, tip = profil().tip;
   const ek = a.kadin && kadinMi() ? a.kadin : a.g === 'bas' ? null : a.kucuk, git_ = n => git('abdest/adim/' + (n + 1));
-  const cizgi = el('div', { class: 'adimlar', role: 'group', 'aria-label': 'Abdest adımları' }, A.map((x, n) => el('button', { type: 'button', class: n < i ? 'oldu' : '', 'aria-label': `${n + 1}. ${x.b}`, 'aria-current': n === i ? 'step' : null, onclick: () => git_(n) }, el('span', {}, n < i ? ikon('tik', 18) : n + 1), el('small', {}, x.b.split(' ')[0]))));
+  const cizgi = el('div', { class: 'adimlar', role: 'group', 'aria-label': 'Abdest adımları' }, A.map((x, n) => el('button', { type: 'button', class: n < i ? 'oldu' : '', 'aria-label': `${n + 1}. ${x.b}`, 'aria-current': n === i ? 'step' : null, onclick: () => git_(n) }, el('span', {}, n < i ? ikon('tik', 18) : n + 1), el('small', {}, x.b))));
   ortala(cizgi); if (!son) onYukle(tip, 'a-' + A[i + 1].g);
   return { baslik: `${a.b}, ${i + 1}. adım`, dugum: el('div', { class: 'stack' }, bas, cizgi,
     el('section', { class: 'card adim-kart' }, el('span', { class: 'tag tag-ana rozet num' }, `Adım ${i + 1} / ${A.length}`),
-      el('div', { class: 'cizim' }, abdestCiz(tip, a.g)),
+      el('div', { class: 'cizim cizim-sahne' }, abdestCiz(tip, a.g)),
       el('h2', {}, a.b), (a.n > 0 || a.farz) && el('p', { class: 'row wrap orta' }, a.n > 0 && el('span', { class: 'tag tag-yesil' }, `${a.n} kez`), a.farz && el('span', { class: 'tag' }, 'Farz')),
       el('p', { class: 'lead' }, a.t), ek && el('p', { class: 'muted' }, ek)),
     altDugmeler(dugme('Geri', () => git_(i - 1), 'btn btn-yan', 'sola', { disabled: i === 0 }), a.g === 'niyet' && calDugmesi(() => [BESMELE]),

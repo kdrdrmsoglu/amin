@@ -100,7 +100,7 @@ html:is([data-text=buyuk],[data-text=cokbuyuk]) .arac{grid-template-columns:repe
 .adimlar button{display:grid;justify-items:center;align-content:start;gap:4px;min-height:62px;position:relative;color:var(--muted)}
 .adimlar button+button::before{content:"";position:absolute;top:17px;right:calc(50% + 24px);width:calc(100% - 48px);height:3px;border-radius:3px;background:var(--line)}
 .adimlar span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);color:var(--ink);font-size:.95rem;font-weight:750}
-.adimlar small{font-size:.8rem;font-weight:600}
+.adimlar small{font-size:.8rem;font-weight:600;white-space:nowrap}
 .adimlar .oldu span,.adimlar button.oldu+button::before{background:var(--yesil);color:var(--on-yesil);border-color:transparent}
 .adimlar [aria-current]{color:var(--ink)} .adimlar [aria-current] small{font-weight:800}
 .adimlar [aria-current] span{background:var(--accent);color:var(--on-accent);border-color:transparent;box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 25%,transparent)}
@@ -112,6 +112,7 @@ html:is([data-text=buyuk],[data-text=cokbuyuk]) .arac{grid-template-columns:repe
 .cizim img{display:block;width:min(100%,350px);height:auto}
 .cizim-kart{border:2px solid var(--art-line);border-radius:24px;box-shadow:var(--shadow);position:relative;padding-top:34px}
 .cizim-kart img{width:min(100%,370px);max-height:42dvh;object-fit:contain;object-position:bottom}
+.cizim-sahne{width:auto;max-width:100%;background:none} .adim-kart .cizim-sahne img{width:auto;max-width:100%;max-height:29dvh;border-radius:20px}
 .cizim-kart .tag{position:absolute;top:14px;left:14px;font-size:1rem;line-height:1.35;padding:5px 15px;letter-spacing:0}
 .say{font-weight:600;white-space:pre}
 .cizim-alcak{padding-top:8px} .cizim-alcak img{max-height:210px}
