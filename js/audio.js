@@ -1,4 +1,4 @@
-// Yalnızca gerçek insan kayıtları çalınır. Yapay ses ve telefonun okuma sesi kullanılmaz.
+// Kur'an ve dualar yalnızca gerçek insan kaydıdır. Türkçe tarif ve niyetler (assets/audio/tr) yapay sestir; Arapça için kullanılmaz.
 // Tek bir <audio> kullanılır: iPhone, kullanıcının dokunuşuyla açılan aynı oynatıcının sıradaki sesi çalmasına izin verir.
 import { durum, kaydet } from './storage.js';
 
@@ -7,6 +7,8 @@ let kayit = {}, sira = [], no = 0, olay = {}, isaret = 0, acik = false;
 
 // data/ses.json: dua kimliği ya da Arapça metin -> assets/audio içindeki dosya adı. Kaydı olmayan metin listede yoktur.
 export const seslerYukle = harita => { kayit = harita; };
+// Türkçe tarif: ses.json "tr" listesinde ad ya da niyet cümlesi -> dosya adı
+export const turkceSes = (tip, ad) => kayit.tr[ad] ? [{ dosya: `tr/${tip}/${kayit.tr[ad]}` }] : [];
 
 // Parça: { dosya, kuran?, satir? }
 export const kisaSes = (metin, kez = 1) => kayit[metin] ? Array(kez).fill({ dosya: kayit[metin] }) : [];

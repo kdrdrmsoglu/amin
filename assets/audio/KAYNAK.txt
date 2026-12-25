@@ -1,4 +1,5 @@
-Bu klasörde yalnızca gerçek insan kayıtları bulunur. Yapay ses kullanılmaz.
+kuran ve dua klasörlerinde yalnızca gerçek insan kayıtları bulunur; Arapçada yapay ses kullanılmaz.
+tr/ : Türkçe abdest tarifi ve niyetler. Supertonic 3 (supertone-inc) ile üretilen yapay ses. Profil başına bir klasör.
 kuran/ : Muhammad Othman Haj Ali kıraati (Hafs). Kaynak: github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah
   Lisans: CC BY-NC-ND 4.0, vakıf kaydı. Ücretsiz kullanılır; satılamaz, ücretli uygulamaya konamaz, değiştirilemez. Dosyalar kaynaktaki hâliyle kopyalandı.
   Dosya adı: sure ve ayet numarası (001002 = Fâtiha 2). 002201, dua kısmının başladığı 3,12. saniyeden çalınır.

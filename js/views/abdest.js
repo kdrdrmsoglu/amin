@@ -1,7 +1,7 @@
 import { profil, kadinMi } from '../storage.js';
 import { el, dugme, ikon, ust, git, bag, uyari } from '../ui.js';
 import { abdestCiz, onYukle } from '../illustrations.js';
-import { sus } from '../audio.js';
+import { sus, turkceSes } from '../audio.js';
 import { calDugmesi, altDugmeler } from '../player.js';
 
 const SEKME = [['adim', 'Abdest'], ['gusul', 'Gusül'], ['teyemmum', 'Teyemmüm'], ['bozanlar', 'Bozanlar']];
@@ -28,6 +28,6 @@ export default function abdest([sekme = 'adim', no], { abdest: V }) {
       el('div', { class: 'cizim cizim-sahne' }, abdestCiz(tip, a.g)),
       el('h2', {}, a.b), (a.n > 0 || a.farz) && el('p', { class: 'row wrap orta' }, a.n > 0 && el('span', { class: 'tag tag-yesil' }, `${a.n} kez`), a.farz && el('span', { class: 'tag' }, 'Farz')),
       el('p', { class: 'lead' }, a.t), ek && el('p', { class: 'muted' }, ek)),
-    altDugmeler(dugme('Geri', () => git_(i - 1), 'btn btn-yan', 'sola', { disabled: i === 0 }), a.g === 'niyet' && calDugmesi(() => [BESMELE]),
+    altDugmeler(dugme('Geri', () => git_(i - 1), 'btn btn-yan', 'sola', { disabled: i === 0 }), calDugmesi(() => a.g === 'niyet' ? [...turkceSes(tip, 'abdest-niyet'), BESMELE, ...turkceSes(tip, 'niyet-abdest')] : turkceSes(tip, 'abdest-' + a.g)),
       son ? dugme('Namaz', () => git('namaz'), 'btn btn-ileri', 'kubbe') : el('button', { type: 'button', class: 'btn btn-ileri', onclick: () => git_(i + 1) }, 'İleri', ikon('saga')))), kapat: sus };
 }

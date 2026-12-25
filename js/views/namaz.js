@@ -2,7 +2,7 @@ import { durum, kaydet, profil, cocukMu, kadinMi } from '../storage.js';
 import { anlik, namazAdimlari, DURUS, POZ } from '../prayers.js';
 import { el, dugme, ikon, ikonDugme, ust, git, bag, uyari, bildir } from '../ui.js';
 import { namazCiz, onYukle } from '../illustrations.js';
-import { sus, duaSesi, kisaSes } from '../audio.js';
+import { sus, duaSesi, kisaSes, turkceSes } from '../audio.js';
 import { calDugmesi, altDugmeler, okumaAyari } from '../player.js';
 
 export const rekat = b => b.say ?? `${b.rek} rekât`;
@@ -50,7 +50,7 @@ export default function namaz([id, no], veri) {
   const git_ = n => git(`namaz/${id}/${n + 1}`), son = i === A.length - 1;
   const durus = a.durus && DURUS[a.durus][kadinMi(p) ? 1 : 0], dualar = (a.oku || []).map(x => veri.sure.find(s => s.id === x));
   const tekrar = () => { const y = scrollY; dispatchEvent(new CustomEvent('yeniden')); scrollTo(0, y); };
-  const ses = () => { let n = 0; return [...dualar.flatMap(d => { const p = duaSesi(d).map(x => x.kuran ? { ...x, satir: n + x.satir } : x); n += d.satirlar.length; return p; }), ...(a.zikir ? kisaSes(a.zikir[1], Math.min(a.kez || 1, 3)) : [])]; };
+  const ses = () => { let n = 0; return [...dualar.flatMap(d => { const p = duaSesi(d).map(x => x.kuran ? { ...x, satir: n + x.satir } : x); n += d.satirlar.length; return p; }), ...(a.zikir ? kisaSes(a.zikir[1], Math.min(a.kez || 1, 3)) : []), ...(a.metin ? turkceSes(p.tip, a.metin) : [])]; };
   const isaretle = ({ acik, parca: p }) => { for (const x of kok.querySelectorAll('[data-satir]')) x.classList.remove('okunan'); if (acik && p?.satir !== undefined) kok.querySelectorAll('[data-satir]')[p.satir]?.classList.add('okunan'); };
   let kilit; const uyanik = async () => { try { if (document.visibilityState === 'visible') { const k = await navigator.wakeLock?.request('screen'); if (bitti) k?.release(); else kilit = k; } } catch { /* desteklenmiyor */ } };
   let bitti = false; uyanik(); document.addEventListener('visibilitychange', uyanik);
