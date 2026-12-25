@@ -1,0 +1,96 @@
+{
+ "kaynak": "Diyanet takvimine göre yayımlanan listeler",
+ "son": "2027-12-24",
+ "gunler": [
+  {
+   "t": "2026-12-10",
+   "ad": "Üç Aylar başlangıcı ve Regaib Kandili",
+   "h": "1 Recep 1448",
+   "k": "gece"
+  },
+  {
+   "t": "2027-01-04",
+   "ad": "Miraç Kandili",
+   "h": "26 Recep 1448",
+   "k": "gece"
+  },
+  {
+   "t": "2027-01-22",
+   "ad": "Berat Kandili",
+   "h": "14 Şaban 1448",
+   "k": "gece"
+  },
+  {
+   "t": "2027-02-08",
+   "ad": "Ramazan başlangıcı",
+   "h": "1 Ramazan 1448",
+   "k": "gun"
+  },
+  {
+   "t": "2027-03-05",
+   "ad": "Kadir Gecesi",
+   "h": "26 Ramazan 1448",
+   "k": "gece"
+  },
+  {
+   "t": "2027-03-08",
+   "ad": "Ramazan Bayramı arefesi",
+   "h": "29 Ramazan 1448",
+   "k": "gun"
+  },
+  {
+   "t": "2027-03-09",
+   "ad": "Ramazan Bayramı",
+   "h": "1 Şevval 1448",
+   "k": "bayram"
+  },
+  {
+   "t": "2027-05-15",
+   "ad": "Kurban Bayramı arefesi",
+   "h": "9 Zilhicce 1448",
+   "k": "gun"
+  },
+  {
+   "t": "2027-05-16",
+   "ad": "Kurban Bayramı",
+   "h": "10 Zilhicce 1448",
+   "k": "bayram"
+  },
+  {
+   "t": "2027-06-06",
+   "ad": "Hicri yılbaşı",
+   "h": "1 Muharrem 1449",
+   "k": "gun"
+  },
+  {
+   "t": "2027-06-15",
+   "ad": "Aşure Günü",
+   "h": "10 Muharrem 1449",
+   "k": "gun"
+  },
+  {
+   "t": "2027-08-13",
+   "ad": "Mevlid Kandili",
+   "h": "11 Rebiülevvel 1449",
+   "k": "gece"
+  },
+  {
+   "t": "2027-11-29",
+   "ad": "Üç Aylar başlangıcı",
+   "h": "1 Recep 1449",
+   "k": "gun"
+  },
+  {
+   "t": "2027-12-02",
+   "ad": "Regaib Kandili",
+   "h": "4 Recep 1449",
+   "k": "gece"
+  },
+  {
+   "t": "2027-12-24",
+   "ad": "Miraç Kandili",
+   "h": "26 Recep 1449",
+   "k": "gece"
+  }
+ ]
+}

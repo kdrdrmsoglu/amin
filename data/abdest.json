@@ -1,0 +1,144 @@
+{
+ "abdest": [
+  {
+   "b": "Niyet",
+   "g": "niyet",
+   "t": "Kalbinden abdest almaya niyet et. Eûzü besmele çek.",
+   "n": 0,
+   "kucuk": "\"Niyet ettim abdest almaya\" diyebilirsin."
+  },
+  {
+   "b": "Eller",
+   "g": "eller",
+   "t": "Ellerini bileklerine kadar yıka. Parmak aralarını da ov.",
+   "n": 3
+  },
+  {
+   "b": "Ağız",
+   "g": "agiz",
+   "t": "Sağ elinle ağzına su al, çalkala ve dök.",
+   "n": 3
+  },
+  {
+   "b": "Burun",
+   "g": "burun",
+   "t": "Sağ elinle burnuna su çek, sol elinle temizle.",
+   "n": 3
+  },
+  {
+   "b": "Yüz",
+   "g": "yuz",
+   "t": "Yüzünü alnından çenene, bir kulağından öbürüne kadar yıka.",
+   "n": 3,
+   "farz": 1
+  },
+  {
+   "b": "Kollar",
+   "g": "kollar",
+   "t": "Önce sağ, sonra sol kolunu dirseklerinle birlikte yıka.",
+   "n": 3,
+   "farz": 1
+  },
+  {
+   "b": "Baş",
+   "g": "bas",
+   "t": "Elini ıslat, başının üstünü mesh et.",
+   "n": 1,
+   "farz": 1,
+   "kadin": "Elini başörtünün altından saçına değdirerek mesh et. Örtünün üzerinden mesh olmaz."
+  },
+  {
+   "b": "Kulaklar ve boyun",
+   "g": "kulak",
+   "t": "Islak parmaklarınla kulaklarının içini ve arkasını, sonra ellerinin dışıyla boynunu mesh et.",
+   "n": 1
+  },
+  {
+   "b": "Ayaklar",
+   "g": "ayak",
+   "t": "Önce sağ, sonra sol ayağını topuklarınla birlikte yıka. Parmak aralarını unutma.",
+   "n": 3,
+   "farz": 1
+  }
+ ],
+ "gusul": {
+  "giris": "Bütün bedenin yıkanmasıdır. Üç farzı vardır.",
+  "adim": [
+   [
+    "Niyet",
+    "Gusül abdestine niyet et, besmele çek.",
+    0
+   ],
+   [
+    "Temizlik",
+    "Ellerini ve bedenindeki kirleri yıka.",
+    0
+   ],
+   [
+    "Abdest",
+    "Namaz abdesti gibi abdest al.",
+    0
+   ],
+   [
+    "Ağız",
+    "Ağzına bolca su al, boğazına kadar çalkala.",
+    1
+   ],
+   [
+    "Burun",
+    "Burnuna su çek, iyice temizle.",
+    1
+   ],
+   [
+    "Bütün beden",
+    "Önce başına, sonra sağ ve sol omzuna su dök. Kuru yer kalmayacak şekilde bütün bedenini yıka.",
+    1
+   ]
+  ],
+  "not_": "\"Farz\" yazan üç adım mutlaka yapılmalıdır."
+ },
+ "teyemmum": {
+  "giris": "Su bulunmadığında ya da su kullanmak zarar verdiğinde temiz toprakla yapılır.",
+  "adim": [
+   [
+    "Niyet",
+    "Ne için teyemmüm ettiğine niyet et.",
+    1
+   ],
+   [
+    "Yüz",
+    "Ellerini temiz toprağa vur, hafifçe silkele ve yüzünün tamamını mesh et.",
+    1
+   ],
+   [
+    "Kollar",
+    "Ellerini ikinci kez toprağa vur. Sol elinle sağ kolunu, sağ elinle sol kolunu dirseklerle birlikte mesh et.",
+    1
+   ]
+  ],
+  "not_": "Su bulununca veya engel kalkınca teyemmüm bozulur."
+ },
+ "bozanlar": {
+  "giris": "Bunlardan biri olursa yeniden abdest alınır.",
+  "madde": [
+   "Tuvalet ihtiyacını gidermek ve yellenmek",
+   "Bedenden kan ya da irin çıkıp akması",
+   "Ağız dolusu kusmak",
+   "Yatarak veya bir yere yaslanarak uyumak",
+   "Bayılmak ya da bilincini kaybetmek",
+   "Rükûlu ve secdeli bir namazda sesli gülmek (yetişkinler için)"
+  ],
+  "bozmaz": "Ağlamak, tırnak veya saç kesmek ve az kusmak abdesti bozmaz."
+ },
+ "mesh": {
+  "giris": "Bazı durumlarda yıkamak yerine ıslak elle üzerinden geçmek yeterlidir.",
+  "madde": [
+   "Mest: Abdestliyken giyilen mestin üstü, her abdestte ıslak elle bir kez mesh edilir.",
+   "Süre: Mukim (yolcu olmayan) için 24 saat, yolcu için 72 saattir. Süre, mest giyildikten sonra abdestin ilk bozulduğu anda başlar.",
+   "Mest ayaktan çıkarsa veya süresi dolarsa mesh biter; abdest varsa yalnızca ayaklar yıkanır.",
+   "Sargı: Yıkamak yaraya zarar veriyorsa sargının üzerine mesh edilir. Bunun süresi yoktur.",
+   "Yara iyileşip sargı çıkınca altı yıkanır."
+  ],
+  "bozmaz": ""
+ }
+}

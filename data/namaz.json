@@ -1,0 +1,128 @@
+[
+ {
+  "id": "sabah",
+  "ad": "Sabah",
+  "v": "imsak",
+  "b": [
+   {
+    "id": "sabah-s",
+    "ad": "Sünnet",
+    "rek": 2,
+    "tur": "sunnet",
+    "niyet": "Niyet ettim Allah rızası için bugünkü sabah namazının sünnetini kılmaya."
+   },
+   {
+    "id": "sabah-f",
+    "ad": "Farz",
+    "rek": 2,
+    "tur": "farz",
+    "niyet": "Niyet ettim Allah rızası için bugünkü sabah namazının farzını kılmaya."
+   }
+  ]
+ },
+ {
+  "id": "ogle",
+  "ad": "Öğle",
+  "v": "ogle",
+  "b": [
+   {
+    "id": "ogle-s",
+    "ad": "İlk sünnet",
+    "rek": 4,
+    "tur": "sunnet",
+    "niyet": "Niyet ettim Allah rızası için bugünkü öğle namazının ilk sünnetini kılmaya."
+   },
+   {
+    "id": "ogle-f",
+    "ad": "Farz",
+    "rek": 4,
+    "tur": "farz",
+    "niyet": "Niyet ettim Allah rızası için bugünkü öğle namazının farzını kılmaya."
+   },
+   {
+    "id": "ogle-ss",
+    "ad": "Son sünnet",
+    "rek": 2,
+    "tur": "sunnet",
+    "niyet": "Niyet ettim Allah rızası için bugünkü öğle namazının son sünnetini kılmaya."
+   }
+  ]
+ },
+ {
+  "id": "ikindi",
+  "ad": "İkindi",
+  "v": "ikindi",
+  "b": [
+   {
+    "id": "ikindi-s",
+    "ad": "Sünnet",
+    "rek": 4,
+    "tur": "gayri",
+    "niyet": "Niyet ettim Allah rızası için bugünkü ikindi namazının sünnetini kılmaya."
+   },
+   {
+    "id": "ikindi-f",
+    "ad": "Farz",
+    "rek": 4,
+    "tur": "farz",
+    "niyet": "Niyet ettim Allah rızası için bugünkü ikindi namazının farzını kılmaya."
+   }
+  ]
+ },
+ {
+  "id": "aksam",
+  "ad": "Akşam",
+  "v": "aksam",
+  "b": [
+   {
+    "id": "aksam-f",
+    "ad": "Farz",
+    "rek": 3,
+    "tur": "farz",
+    "niyet": "Niyet ettim Allah rızası için bugünkü akşam namazının farzını kılmaya."
+   },
+   {
+    "id": "aksam-s",
+    "ad": "Sünnet",
+    "rek": 2,
+    "tur": "sunnet",
+    "niyet": "Niyet ettim Allah rızası için bugünkü akşam namazının sünnetini kılmaya."
+   }
+  ]
+ },
+ {
+  "id": "yatsi",
+  "ad": "Yatsı",
+  "v": "yatsi",
+  "b": [
+   {
+    "id": "yatsi-s",
+    "ad": "İlk sünnet",
+    "rek": 4,
+    "tur": "gayri",
+    "niyet": "Niyet ettim Allah rızası için bugünkü yatsı namazının ilk sünnetini kılmaya."
+   },
+   {
+    "id": "yatsi-f",
+    "ad": "Farz",
+    "rek": 4,
+    "tur": "farz",
+    "niyet": "Niyet ettim Allah rızası için bugünkü yatsı namazının farzını kılmaya."
+   },
+   {
+    "id": "yatsi-ss",
+    "ad": "Son sünnet",
+    "rek": 2,
+    "tur": "sunnet",
+    "niyet": "Niyet ettim Allah rızası için bugünkü yatsı namazının son sünnetini kılmaya."
+   },
+   {
+    "id": "vitir",
+    "ad": "Vitir",
+    "rek": 3,
+    "tur": "vitir",
+    "niyet": "Niyet ettim Allah rızası için bugünkü vitir namazını kılmaya."
+   }
+  ]
+ }
+]

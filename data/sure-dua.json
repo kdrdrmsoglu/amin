@@ -1,0 +1,383 @@
+[
+ {
+  "id": "subhaneke",
+  "ad": "Sübhâneke",
+  "tur": "dua",
+  "ne": "Namaza başlarken okunur.",
+  "satirlar": [
+   {
+    "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ",
+    "ok": "Sübhânekellâhümme ve bi hamdik",
+    "an": "Allah'ım, seni her türlü eksiklikten uzak tutar ve seni överim."
+   },
+   {
+    "ar": "وَتَبَارَكَ اسْمُكَ",
+    "ok": "ve tebârakesmük",
+    "an": "Senin adın mübarektir."
+   },
+   {
+    "ar": "وَتَعَالَى جَدُّكَ",
+    "ok": "ve teâlâ ceddük",
+    "an": "Şanın çok yücedir."
+   },
+   {
+    "ar": "وَلَا إِلٰهَ غَيْرُكَ",
+    "ok": "ve lâ ilâhe gayrük",
+    "an": "Senden başka ilah yoktur."
+   }
+  ],
+  "cocuk": "Allah'ım, sen çok yücesin. Seni seviyor ve övüyorum."
+ },
+ {
+  "id": "fatiha",
+  "ad": "Fâtiha",
+  "tur": "sure",
+  "no": 1,
+  "satirlar": [
+   {
+    "ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "ok": "Bismillâhirrahmânirrahîm",
+    "an": "Rahmân ve Rahîm olan Allah'ın adıyla.",
+    "kuran": "001001"
+   },
+   {
+    "ar": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+    "ok": "Elhamdü lillâhi rabbil âlemîn",
+    "an": "Hamd, âlemlerin Rabbi olan Allah'adır.",
+    "kuran": "001002"
+   },
+   {
+    "ar": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "ok": "Errahmânirrahîm",
+    "an": "O, Rahmân'dır, Rahîm'dir.",
+    "kuran": "001003"
+   },
+   {
+    "ar": "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+    "ok": "Mâliki yevmiddîn",
+    "an": "Hesap gününün sahibidir.",
+    "kuran": "001004"
+   },
+   {
+    "ar": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+    "ok": "İyyâke na'büdü ve iyyâke nesteîn",
+    "an": "Yalnız sana kulluk eder, yalnız senden yardım dileriz.",
+    "kuran": "001005"
+   },
+   {
+    "ar": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+    "ok": "İhdinassırâtal müstakîm",
+    "an": "Bizi doğru yola ilet.",
+    "kuran": "001006"
+   },
+   {
+    "ar": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+    "ok": "Sırâtallezîne en'amte aleyhim, gayril mağdûbi aleyhim ve leddâllîn",
+    "an": "Nimet verdiklerinin yoluna; gazaba uğrayanların ve sapanların yoluna değil.",
+    "kuran": "001007"
+   }
+  ],
+  "cocuk": "Allah'a teşekkür eder, bize doğru yolu göstermesini isteriz.",
+  "adAr": "الفاتحة"
+ },
+ {
+  "id": "kevser",
+  "ad": "Kevser",
+  "tur": "sure",
+  "no": 108,
+  "satirlar": [
+   {
+    "ar": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+    "ok": "İnnâ a'taynâkel kevser",
+    "an": "Şüphesiz biz sana Kevser'i verdik.",
+    "kuran": "108001"
+   },
+   {
+    "ar": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+    "ok": "Fe salli li rabbike venhar",
+    "an": "O hâlde Rabbin için namaz kıl ve kurban kes.",
+    "kuran": "108002"
+   },
+   {
+    "ar": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+    "ok": "İnne şânieke hüvel ebter",
+    "an": "Asıl sonu kesik olan, sana kin duyandır.",
+    "kuran": "108003"
+   }
+  ],
+  "cocuk": "Allah Peygamberimize çok güzel nimetler verdi. Biz de O'na namazla teşekkür ederiz.",
+  "adAr": "الكوثر"
+ },
+ {
+  "id": "ihlas",
+  "ad": "İhlâs",
+  "tur": "sure",
+  "no": 112,
+  "satirlar": [
+   {
+    "ar": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+    "ok": "Kul hüvallâhü ehad",
+    "an": "De ki: O Allah birdir.",
+    "kuran": "112001"
+   },
+   {
+    "ar": "ٱللَّهُ ٱلصَّمَدُ",
+    "ok": "Allâhüssamed",
+    "an": "Allah Samed'dir; her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir.",
+    "kuran": "112002"
+   },
+   {
+    "ar": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+    "ok": "Lem yelid ve lem yûled",
+    "an": "O doğurmamış ve doğurulmamıştır.",
+    "kuran": "112003"
+   },
+   {
+    "ar": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+    "ok": "Ve lem yekün lehû küfüven ehad",
+    "an": "Hiçbir şey O'nun dengi değildir.",
+    "kuran": "112004"
+   }
+  ],
+  "cocuk": "Allah birdir. O'nun bir benzeri yoktur.",
+  "adAr": "الإخلاص"
+ },
+ {
+  "id": "felak",
+  "ad": "Felak",
+  "tur": "sure",
+  "no": 113,
+  "satirlar": [
+   {
+    "ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+    "ok": "Kul eûzü bi rabbil felak",
+    "an": "De ki: Sabahın Rabbine sığınırım.",
+    "kuran": "113001"
+   },
+   {
+    "ar": "مِن شَرِّ مَا خَلَقَ",
+    "ok": "Min şerri mâ halak",
+    "an": "Yarattığı şeylerin kötülüğünden,",
+    "kuran": "113002"
+   },
+   {
+    "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+    "ok": "Ve min şerri gâsikın izâ vekab",
+    "an": "karanlığı çöktüğünde gecenin kötülüğünden,",
+    "kuran": "113003"
+   },
+   {
+    "ar": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ",
+    "ok": "Ve min şerrinneffâsâti fil ukad",
+    "an": "düğümlere üfleyenlerin kötülüğünden,",
+    "kuran": "113004"
+   },
+   {
+    "ar": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+    "ok": "Ve min şerri hâsidin izâ hased",
+    "an": "ve kıskandığında kıskanç kişinin kötülüğünden.",
+    "kuran": "113005"
+   }
+  ],
+  "cocuk": "Allah'ım, bizi bütün kötülüklerden koru.",
+  "adAr": "الفلق"
+ },
+ {
+  "id": "nas",
+  "ad": "Nâs",
+  "tur": "sure",
+  "no": 114,
+  "satirlar": [
+   {
+    "ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+    "ok": "Kul eûzü bi rabbinnâs",
+    "an": "De ki: İnsanların Rabbine sığınırım.",
+    "kuran": "114001"
+   },
+   {
+    "ar": "مَلِكِ ٱلنَّاسِ",
+    "ok": "Melikinnâs",
+    "an": "İnsanların hükümdarına,",
+    "kuran": "114002"
+   },
+   {
+    "ar": "إِلَٰهِ ٱلنَّاسِ",
+    "ok": "İlâhinnâs",
+    "an": "insanların ilahına;",
+    "kuran": "114003"
+   },
+   {
+    "ar": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+    "ok": "Min şerril vesvâsil hannâs",
+    "an": "sinsi vesvesecinin kötülüğünden.",
+    "kuran": "114004"
+   },
+   {
+    "ar": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+    "ok": "Ellezî yüvesvisü fî sudûrinnâs",
+    "an": "O, insanların kalplerine vesvese verir.",
+    "kuran": "114005"
+   },
+   {
+    "ar": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+    "ok": "Minel cinneti vennâs",
+    "an": "Cinlerden de olur, insanlardan da.",
+    "kuran": "114006"
+   }
+  ],
+  "cocuk": "Allah'ım, bizi kötü düşüncelerden koru.",
+  "adAr": "الناس"
+ },
+ {
+  "id": "ettehiyyatu",
+  "ad": "Ettehiyyâtü",
+  "tur": "dua",
+  "ne": "Her oturuşta okunur.",
+  "satirlar": [
+   {
+    "ar": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+    "ok": "Ettehiyyâtü lillâhi vessalevâtü vettayyibât",
+    "an": "Dil, beden ve mal ile yapılan bütün ibadetler Allah içindir."
+   },
+   {
+    "ar": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+    "ok": "Esselâmü aleyke eyyühennebiyyü ve rahmetullâhi ve berekâtüh",
+    "an": "Ey Peygamber! Selam, Allah'ın rahmeti ve bereketi senin üzerine olsun."
+   },
+   {
+    "ar": "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+    "ok": "Esselâmü aleynâ ve alâ ibâdillâhissâlihîn",
+    "an": "Selam bizim ve Allah'ın iyi kullarının üzerine olsun."
+   },
+   {
+    "ar": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللَّهُ",
+    "ok": "Eşhedü en lâ ilâhe illallâh",
+    "an": "Şahitlik ederim ki Allah'tan başka ilah yoktur."
+   },
+   {
+    "ar": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+    "ok": "ve eşhedü enne Muhammeden abdühû ve rasûlüh",
+    "an": "Yine şahitlik ederim ki Muhammed O'nun kulu ve elçisidir."
+   }
+  ],
+  "cocuk": "Peygamberimize ve bütün iyi insanlara selam göndeririz."
+ },
+ {
+  "id": "salli",
+  "ad": "Allâhümme salli",
+  "tur": "dua",
+  "ne": "Son oturuşta okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+    "ok": "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed",
+    "an": "Allah'ım, Muhammed'e ve ailesine rahmet et."
+   },
+   {
+    "ar": "كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ",
+    "ok": "kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm",
+    "an": "İbrahim'e ve ailesine rahmet ettiğin gibi."
+   },
+   {
+    "ar": "إِنَّكَ حَمِيدٌ مَجِيدٌ",
+    "ok": "inneke hamîdün mecîd",
+    "an": "Şüphesiz sen övülmeye layıksın, şanın yücedir."
+   }
+  ],
+  "cocuk": "Allah'ım, Peygamberimizi ve ailesini rahmetinle sar."
+ },
+ {
+  "id": "barik",
+  "ad": "Allâhümme bârik",
+  "tur": "dua",
+  "ne": "Son oturuşta okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+    "ok": "Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed",
+    "an": "Allah'ım, Muhammed'e ve ailesine bereket ver."
+   },
+   {
+    "ar": "كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ",
+    "ok": "kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm",
+    "an": "İbrahim'e ve ailesine bereket verdiğin gibi."
+   },
+   {
+    "ar": "إِنَّكَ حَمِيدٌ مَجِيدٌ",
+    "ok": "inneke hamîdün mecîd",
+    "an": "Şüphesiz sen övülmeye layıksın, şanın yücedir."
+   }
+  ],
+  "cocuk": "Allah'ım, Peygamberimize ve ailesine bereket ver."
+ },
+ {
+  "id": "rabbena",
+  "ad": "Rabbenâ duaları",
+  "tur": "dua",
+  "ne": "Selamdan önce okunur.",
+  "satirlar": [
+   {
+    "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "ok": "Rabbenâ âtinâ fiddünyâ haseneten ve fil âhirati haseneten ve kınâ azâbennâr",
+    "an": "Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru.",
+    "kuran": "002201#t=3.12"
+   },
+   {
+    "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+    "ok": "Rabbenağfirlî ve li vâlideyye ve lil mü'minîne yevme yekûmül hisâb",
+    "an": "Rabbimiz! Hesap gününde beni, anne babamı ve bütün müminleri bağışla.",
+    "kuran": "014041"
+   }
+  ],
+  "cocuk": "Allah'ım, bana, anneme, babama ve herkese iyilik ver."
+ },
+ {
+  "id": "kunut",
+  "ad": "Kunut duaları",
+  "tur": "dua",
+  "ne": "Vitir namazının üçüncü rekâtında okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنَسْتَهْدِيكَ",
+    "ok": "Allâhümme innâ nesteînüke ve nestağfiruke ve nestehdîk",
+    "an": "Allah'ım! Senden yardım, bağışlanma ve doğru yolu isteriz."
+   },
+   {
+    "ar": "وَنُؤْمِنُ بِكَ وَنَتُوبُ إِلَيْكَ وَنَتَوَكَّلُ عَلَيْكَ",
+    "ok": "ve nü'minü bike ve netûbü ileyk, ve netevekkelü aleyk",
+    "an": "Sana inanır, sana tövbe eder, sana güveniriz."
+   },
+   {
+    "ar": "وَنُثْنِي عَلَيْكَ الْخَيْرَ كُلَّهُ نَشْكُرُكَ وَلَا نَكْفُرُكَ",
+    "ok": "ve nüsnî aleykel hayra küllehû neşküruke ve lâ nekfüruk",
+    "an": "Bütün hayırlar için seni över, sana şükreder, nankörlük etmeyiz."
+   },
+   {
+    "ar": "وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ",
+    "ok": "ve nahleu ve netrukü men yefcüruk",
+    "an": "Sana karşı geleni bırakır, ondan uzak dururuz."
+   },
+   {
+    "ar": "اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ",
+    "ok": "Allâhümme iyyâke na'büdü ve leke nusallî ve nescüdü",
+    "an": "Allah'ım! Yalnız sana kulluk eder, senin için namaz kılar ve secde ederiz."
+   },
+   {
+    "ar": "وَإِلَيْكَ نَسْعَى وَنَحْفِدُ",
+    "ok": "ve ileyke nes'â ve nahfid",
+    "an": "Yalnız sana koşar, sana yaklaşmaya çalışırız."
+   },
+   {
+    "ar": "نَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ",
+    "ok": "nercû rahmeteke ve nahşâ azâbek",
+    "an": "Rahmetini umar, azabından korkarız."
+   },
+   {
+    "ar": "إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+    "ok": "inne azâbeke bil küffâri mülhık",
+    "an": "Şüphesiz azabın inkârcılara ulaşır."
+   }
+  ],
+  "cocuk": "Allah'ım, senden yardım isteriz. Sana inanır ve sana teşekkür ederiz."
+ }
+]
