@@ -72,30 +72,63 @@ export const DURUS = {
   secde: ['Dirseklerini yerden ve yanlarından uzak tut.', 'Kollarını yanlarına yaklaştır, toplu dur.'],
   oturus: ['Sol ayağının üzerine otur, sağ ayağını dik tut.', 'Ayaklarını sağ yana çıkar, öylece otur.'],
 };
+// Duruşların adı ve kısa açıklaması
+export const POZ = {
+  niyet: ['Kıyam', 'Ayakta duruş, kollar yanda'], tekbir: ['Tekbir', 'Elleri kaldırma'], kiyam: ['Kıyam', 'Ayakta duruş, eller bağlı'], ruku: ['Rükû', 'Eğilme'], kavme: ['Kavme', 'Rükûdan doğrulup dik durma'],
+  secde: ['Secde', 'Alnı ve burnu yere koyma'], celse: ['Celse', 'İki secde arasında oturma'], oturus: ['Ka\'de', 'Dua okuyarak oturma'], 'selam-sag': ['Selam', 'Başı sağa çevirme'], 'selam-sol': ['Selam', 'Başı sola çevirme'], 'ayakta-sag': ['Selam', 'Ayakta, başı sağa çevirme'], 'ayakta-sol': ['Selam', 'Ayakta, başı sola çevirme'],
+};
+const TEKBIR = ['Allâhü ekber', 'اللّٰهُ أَكْبَرُ', 'Allah en büyüktür.'];
+const SELAM = ['Esselâmü aleyküm ve rahmetullâh', 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ', 'Selam ve Allah\'ın rahmeti üzerinize olsun.'];
+const TESBIH = ['Sübhânallâhi velhamdülillâhi ve lâ ilâhe illallâhü vallâhü ekber', 'سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ', 'Allah her eksiklikten uzaktır, hamd O\'nadır, O\'ndan başka ilah yoktur, Allah en büyüktür.'];
+const selamlar = (e, r, on) => { e(on + '-sag', 'Sağa selam', r, { zikir: SELAM, not: 'Başını sağa çevir, omzuna bak.' }); e(on + '-sol', 'Sola selam', r, { zikir: SELAM, not: 'Başını sola çevir, omzuna bak.' }); };
+// Cenaze namazı: ayakta dört tekbir, rükû ve secde yok
+function cenazeAdimlari(b) {
+  const A = [], e = (poz, ad, rek, x = {}) => A.push({ poz, ad, rek, ...x });
+  const tekbir = n => e('kiyam', `${n}. tekbir`, 0, { zikir: TEKBIR, durus: 'kiyam', not: 'Ellerini kaldırmadan söyle.' });
+  e('niyet', 'Niyet', 0, { metin: b.niyet, not: b.not_ });
+  e('tekbir', '1. tekbir', 0, { zikir: TEKBIR, durus: 'tekbir', not: 'Sonra ellerini bağla.' });
+  e('kiyam', 'Sübhâneke', 0, { oku: ['subhaneke'], zikir: ['ve celle senâük', 'وَجَلَّ ثَنَاؤُكَ', 'Senin övgün yücedir.'], durus: 'kiyam', not: 'Bu ek söz "ve teâlâ ceddük" ile "ve lâ ilâhe gayrük" arasında söylenir.' });
+  tekbir(2); e('kiyam', 'Salli ve Bârik', 0, { oku: ['salli', 'barik'], durus: 'kiyam' });
+  tekbir(3); e('kiyam', 'Cenaze duası', 0, { oku: ['cenaze-duasi'], durus: 'kiyam', not: 'Çocuk cenazesinde çocuk için olan dua okunur. Bu duaları bilmeyen Kunut ya da Rabbenâ duasını okuyabilir.' });
+  tekbir(4); selamlar(e, 0, 'ayakta');
+  return A;
+}
 export function namazAdimlari(b) {
+  if (b.tur === 'cenaze') return cenazeAdimlari(b);
   const A = [], e = (poz, ad, rek, x = {}) => A.push({ poz, ad, rek, ...x });
   const SURE = ['kevser', 'ihlas', 'felak', 'nas'];
-  e('niyet', 'Niyet', 1, { metin: b.niyet, not: 'Kıbleye dön. Niyeti kalbinden geçirmen yeterlidir.' });
-  e('tekbir', 'Başlangıç tekbiri', 1, { zikir: ['Allâhü ekber', 'اللّٰهُ أَكْبَرُ', 'Allah en büyüktür.'], durus: 'tekbir' });
+  e('niyet', 'Niyet', 1, { metin: b.niyet, not: ['Kıbleye dön. Niyeti kalbinden geçirmen yeterlidir.', b.not_].filter(Boolean).join(' ') });
+  const yeniden = b.tur === 'gayri' || b.tur === 'tesbih'; // dört rekâtlı nafileler ikişer ikişer kılınıyor gibi okunur
+  const tesbih = (r, poz, kez, x) => b.tur === 'tesbih' && e(poz, 'Tesbih', r, { zikir: TESBIH, kez, ...x });
+  const zevaid = (r, not) => b.tur === 'bayram' && e('tekbir', 'Bayram tekbirleri', r, { zikir: TEKBIR, kez: 3, durus: 'tekbir', not });
+  e('tekbir', 'Başlangıç tekbiri', 1, { zikir: TEKBIR, durus: 'tekbir' });
   for (let r = 1; r <= b.rek; r++) {
     const oturus2 = r === 2 && b.rek > 2;
-    if (r === 1 || (r === 3 && b.tur === 'gayri')) e('kiyam', 'Kıyam', r, { oku: ['subhaneke'], durus: 'kiyam', not: 'Ardından içinden "Eûzü billâhi mineşşeytânirracîm" de.' });
-    e('kiyam', 'Kıyam', r, { oku: ['fatiha'], durus: 'kiyam', not: 'Bitince "Âmin" de.' });
-    if (b.tur !== 'farz' || r <= 2) e('kiyam', 'Kıyam', r, { oku: [SURE[r - 1]], durus: 'kiyam', not: 'Bildiğin başka bir sureyi de okuyabilirsin.' });
+    if (r === 1 || (r === 3 && yeniden)) e('kiyam', 'Kıyam', r, { oku: ['subhaneke'], durus: 'kiyam', not: b.cemaat ? 'İçinden oku.' : 'Ardından içinden "Eûzü billâhi mineşşeytânirracîm" de.' });
+    if (r === 1) zevaid(r, 'İmamla birlikte üç tekbir al. İlk ikisinde ellerini yanlarına sal, üçüncüsünde bağla.');
+    tesbih(r, 'kiyam', 15, { durus: 'kiyam' });
+    if (b.cemaat) e('kiyam', 'Dinleme', r, { metin: 'İmam Fâtiha\'yı ve bir sureyi okur. Sen sessizce dinle.', durus: 'kiyam', not: 'Fâtiha bitince içinden "Âmin" de.' });
+    else e('kiyam', 'Kıyam', r, { oku: ['fatiha'], durus: 'kiyam', not: 'Bitince "Âmin" de.' });
+    if (!b.cemaat && (b.tur !== 'farz' || r <= 2)) e('kiyam', 'Kıyam', r, { oku: [SURE[r - 1]], durus: 'kiyam', not: 'Bildiğin başka bir sureyi de okuyabilirsin.' });
+    if (r === 2) zevaid(r, 'İmamla birlikte üç tekbir al. Her birinde ellerini kaldır, sonra yanlarına sal.');
+    tesbih(r, 'kiyam', 10, { durus: 'kiyam' });
     if (b.tur === 'vitir' && r === 3) {
-      e('tekbir', 'Kunut tekbiri', r, { zikir: ['Allâhü ekber', 'اللّٰهُ أَكْبَرُ', 'Allah en büyüktür.'], durus: 'tekbir', not: 'Ellerini kaldır, sonra yeniden bağla.' });
+      e('tekbir', 'Kunut tekbiri', r, { zikir: TEKBIR, durus: 'tekbir', not: 'Ellerini kaldır, sonra yeniden bağla.' });
       e('kiyam', 'Kunut', r, { oku: ['kunut'], durus: 'kiyam' });
     }
     e('ruku', 'Rükû', r, { kez: 3, zikir: ['Sübhâne rabbiyel azîm', 'سُبْحَانَ رَبِّيَ الْعَظِيمِ', 'Yüce Rabbim her eksiklikten uzaktır.'], durus: 'ruku', not: '"Allâhü ekber" diyerek eğil.' });
-    e('kavme', 'Doğrulma', r, { zikir: ['Semiallâhü limen hamideh. Rabbenâ lekel hamd', 'سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ', 'Allah kendisine hamd edeni işitir. Rabbimiz, hamd sanadır.'], not: 'Dik dur, kolların yanında olsun.' });
+    tesbih(r, 'ruku', 10, { durus: 'ruku' });
+    e('kavme', 'Doğrulma', r, { zikir: ['Semiallâhü limen hamideh. Rabbenâ lekel hamd', 'سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ', 'Allah kendisine hamd edeni işitir. Rabbimiz, hamd sanadır.'], not: b.cemaat ? 'İlk sözü imam söyler, sen "Rabbenâ lekel hamd" de. Dik dur, kolların yanında olsun.' : 'Dik dur, kolların yanında olsun.' });
+    tesbih(r, 'kavme', 10);
     const secde = n => e('secde', `${n}. secde`, r, { kez: 3, zikir: ['Sübhâne rabbiyel a\'lâ', 'سُبْحَانَ رَبِّيَ الْأَعْلَى', 'En yüce Rabbim her eksiklikten uzaktır.'], durus: 'secde', not: '"Allâhü ekber" diyerek secdeye var. Alnın ve burnun yere değsin.' });
-    secde(1);
-    e('oturus', 'Kısa oturuş', r, { zikir: ['Allâhü ekber', 'اللّٰهُ أَكْبَرُ', 'Allah en büyüktür.'], durus: 'oturus', not: 'İki secde arasında kısa bir süre otur.' });
-    secde(2);
-    if (oturus2) e('oturus', 'İlk oturuş', r, { oku: b.tur === 'gayri' ? ['ettehiyyatu', 'salli', 'barik'] : ['ettehiyyatu'], durus: 'oturus', not: 'Bitince "Allâhü ekber" diyerek ayağa kalk.' });
+    secde(1); tesbih(r, 'secde', 10, { durus: 'secde' });
+    e('celse', 'Kısa oturuş', r, { zikir: TEKBIR, durus: 'oturus', not: 'İki secde arasında kısa bir süre otur.' });
+    tesbih(r, 'celse', 10, { durus: 'oturus' });
+    secde(2); tesbih(r, 'secde', 10, { durus: 'secde' });
+    if (oturus2) e('oturus', 'İlk oturuş', r, { oku: yeniden ? ['ettehiyyatu', 'salli', 'barik'] : ['ettehiyyatu'], durus: 'oturus', not: 'Bitince "Allâhü ekber" diyerek ayağa kalk.' });
     if (r === b.rek) {
       e('oturus', 'Son oturuş', r, { oku: ['ettehiyyatu', 'salli', 'barik', 'rabbena'], durus: 'oturus' });
-      e('selam', 'Selam', r, { zikir: ['Esselâmü aleyküm ve rahmetullâh', 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ', 'Selam ve Allah\'ın rahmeti üzerinize olsun.'], not: 'Önce sağa, sonra sola dönerek söyle.', kez: 2 });
+      selamlar(e, r, 'selam');
     }
   }
   return A;

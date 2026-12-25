@@ -1,14 +1,14 @@
 // Dosyalardan biri değişince SURUM artırılmalıdır; yoksa eski kopya açılır.
-const SURUM = 'amin-1.1.0';
-const SESLER = 'amin-ses-1'; // sesler büyük olduğu için ayrı saklanır; ses dosyaları değişirse bu ad artırılır
+const SURUM = 'amin-1.2.1';
+const SESLER = 'amin-ses-2'; // sesler büyük olduğu için ayrı saklanır; ses dosyaları değişirse bu ad artırılır
 const KISILER = ['kiz', 'erkekcocuk', 'kadin', 'erkek'];
-const CIZIMLER = ['niyet', 'tekbir', 'kiyam', 'ruku', 'secde', 'oturus', 'selam', 'a-niyet', 'a-eller', 'a-agiz', 'a-burun', 'a-yuz', 'a-kollar', 'a-bas', 'a-kulak', 'a-ayak', 'profil', 'yuz'];
+const CIZIMLER = ['niyet', 'tekbir', 'kiyam', 'ruku', 'secde', 'oturus', 'selam-sag', 'selam-sol', 'ayakta-sag', 'ayakta-sol', 'a-niyet', 'a-eller', 'a-agiz', 'a-burun', 'a-yuz', 'a-kollar', 'a-bas', 'a-kulak', 'a-ayak', 'profil', 'yuz'];
 const DOSYALAR = [
   './', 'index.html', 'manifest.json',
   'css/theme.css', 'css/layout.css', 'css/components.css',
-  'js/boot.js', 'js/app.js', 'js/storage.js', 'js/prayers.js', 'js/audio.js', 'js/player.js', 'js/illustrations.js', 'js/ui.js', 'js/vendor/adhan.esm.min.js',
+  'js/boot.js', 'js/app.js', 'js/storage.js', 'js/prayers.js', 'js/audio.js', 'js/player.js', 'js/illustrations.js', 'js/ui.js', 'js/vendor/adhan.esm.min.js', 'js/vendor/sapma.esm.min.js', 'js/compass.js',
   'js/views/onboarding.js', 'js/views/home.js', 'js/views/location.js', 'js/views/abdest.js', 'js/views/namaz.js', 'js/views/sure.js', 'js/views/tools.js', 'js/views/settings.js',
-  'data/abdest.json', 'data/namaz.json', 'data/sure-dua.json', 'data/esma.json', 'data/ayetler.json', 'data/dersler.json', 'data/dini-gunler.json', 'data/iller.json', 'data/ses.json',
+  'data/abdest.json', 'data/namaz.json', 'data/namaz-diger.json', 'data/sure-dua.json', 'data/esma.json', 'data/ayetler.json', 'data/dersler.json', 'data/dini-gunler.json', 'data/iller.json', 'data/ses.json',
   'assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2', 'assets/fonts/amiri-arabic-400-normal.woff2',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/maskable-512.png', 'assets/icons/apple-touch-icon.png',
   'assets/illustrations/sus.webp', ...KISILER.flatMap(k => CIZIMLER.map(c => `assets/illustrations/${k}-${c}.webp`)),

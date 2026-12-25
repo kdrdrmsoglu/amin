@@ -3,7 +3,7 @@ const ANAHTAR = 'amin:v1';
 const VARSAYILAN = {
   profiller: [], etkin: null, yer: null,
   tema: 'sistem', yazi: 'normal',
-  arapca: true, anlam: true, dil: 'ar', hiz: 1, tekrar: false, bildirim: false,
+  arapca: true, anlam: true, hiz: 1, tekrar: false, bildirim: false,
 };
 export const PROFILLER = { kiz: 'Kız Çocuk', erkekcocuk: 'Erkek Çocuk', kadin: 'Kadın', erkek: 'Erkek' };
 
@@ -28,7 +28,6 @@ export function temizle(ham) {
   if (['sistem', 'acik', 'koyu'].includes(h.tema)) s.tema = h.tema;
   if (['normal', 'buyuk', 'cokbuyuk'].includes(h.yazi)) s.yazi = h.yazi;
   if ([0.75, 1, 1.25].includes(h.hiz)) s.hiz = h.hiz;
-  if (['ar', 'tr'].includes(h.dil)) s.dil = h.dil;
   for (const k of ['arapca', 'anlam', 'bildirim', 'tekrar']) if (typeof h[k] === 'boolean') s[k] = h[k];
   return s;
 }

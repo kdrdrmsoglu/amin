@@ -194,3 +194,17 @@ dialog>div{padding:16px 18px calc(22px + env(safe-area-inset-bottom))}
 .kemer{position:absolute;inset:0 6px -20px;border:2px solid var(--gold);border-bottom:0;border-radius:50% 50% 0 0/38% 38% 0 0;opacity:.55;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
 .kemer::after{content:"";position:absolute;inset:8px 8px 0;border:1.5px solid var(--gold);border-bottom:0;border-radius:inherit}
 @media print{.sus{display:none}}
+
+/* Duruş adı, namaz bölümleri ve kıble pusulası */
+.ikili{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.poz-ad{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px 10px;width:100%;padding:8px 14px;background:#1B4F3A;color:#fff;text-align:center}
+.poz-ad b{font-size:1.25rem;font-weight:750} .poz-ad span{font-size:.95rem}
+.cizim-poz{padding-top:12px} .cizim-poz img{max-height:250px} .cizim-poz .muted{padding:10px 16px 14px;text-align:center;color:#33493F}
+.vakit-ne{padding:2px 0 8px;line-height:1.5}
+.zikirler>li{padding:14px 0;text-align:center;display:grid;gap:4px}
+.kible-kart{position:relative}
+.kible-uc{display:none;width:0;height:0;margin:0 auto -6px;border:13px solid transparent;border-top:20px solid #fff;border-bottom:0}
+.canli .kible-uc{display:block}
+.kible-yazi{display:block;font-size:1.55rem;font-variant-numeric:tabular-nums;min-height:1.5em}
+.kible-kart.tamam{outline:5px solid #F5C45E;outline-offset:-5px} .tamam .kible-uc{border-top-color:#F5C45E}
+.rek{flex:none;max-width:84px;text-align:right}

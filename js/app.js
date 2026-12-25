@@ -10,9 +10,9 @@ import sure from './views/sure.js';
 import araclar from './views/tools.js';
 import ayarlar from './views/settings.js';
 
-export const SURUM = '1.1.0 (25.12.2026)';
+export const SURUM = '1.2.1 (25.12.2026)';
 const MENU = [['', 'Ana Sayfa', 'ev', home], ['abdest', 'Abdest', 'damla', abdest], ['namaz', 'Namaz', 'kubbe', namaz], ['sure', 'Sure', 'kitap', sure], ['araclar', 'Araçlar', 'canta', araclar]];
-const DOSYA = { abdest: 'abdest', namaz: 'namaz', sure: 'sure-dua', esma: 'esma', ayetler: 'ayetler', dersler: 'dersler', dini: 'dini-gunler', ses: 'ses', iller: 'iller' };
+const DOSYA = { abdest: 'abdest', namaz: 'namaz', diger: 'namaz-diger', sure: 'sure-dua', esma: 'esma', ayetler: 'ayetler', dersler: 'dersler', dini: 'dini-gunler', ses: 'ses', iller: 'iller' };
 const kok = document.getElementById('app'), nav = document.querySelector('.nav');
 const karanlik = matchMedia('(prefers-color-scheme: dark)');
 let veri = null, ekran = null, sonTip = null, sonYol = null, sonrakiVakit = null;
@@ -98,7 +98,7 @@ export async function sesleriSakla() {
   const p = profil(); if (!p || !veri || navigator.connection?.saveData) return;
   try {
     const kuran = veri.sure.flatMap(d => d.satirlar).filter(s => s.kuran).map(s => `assets/audio/kuran/${s.kuran.split('#')[0]}.mp3`);
-    (await navigator.serviceWorker.ready).active.postMessage({ sakla: [...kuran, ...Object.values(veri.ses).map(k => `assets/audio/${p.tip}/${k}.mp3`)] });
+    (await navigator.serviceWorker.ready).active.postMessage({ sakla: [...kuran, ...Object.values(veri.ses).map(k => `assets/audio/${k}.mp3`)] });
   } catch { /* çevrimdışı saklama yok */ }
 }
 basla();

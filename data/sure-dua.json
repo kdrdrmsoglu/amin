@@ -379,5 +379,97 @@
    }
   ],
   "cocuk": "Allah'ım, senden yardım isteriz. Sana inanır ve sana teşekkür ederiz."
+ },
+ {
+  "id": "cenaze-duasi",
+  "ad": "Cenaze duası",
+  "tur": "dua",
+  "ne": "Cenaze namazında üçüncü tekbirden sonra okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا",
+    "ok": "Allâhümmağfir li hayyinâ ve meyyitinâ",
+    "an": "Allah'ım, dirimizi ve ölümüzü bağışla."
+   },
+   {
+    "ar": "وَشَاهِدِنَا وَغَائِبِنَا",
+    "ok": "ve şâhidinâ ve gâibinâ",
+    "an": "Burada olanımızı ve olmayanımızı,"
+   },
+   {
+    "ar": "وَصَغِيرِنَا وَكَبِيرِنَا",
+    "ok": "ve sagîrinâ ve kebîrinâ",
+    "an": "küçüğümüzü ve büyüğümüzü,"
+   },
+   {
+    "ar": "وَذَكَرِنَا وَأُنْثَانَا",
+    "ok": "ve zekerinâ ve ünsânâ",
+    "an": "erkeğimizi ve kadınımızı bağışla."
+   },
+   {
+    "ar": "اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ",
+    "ok": "Allâhümme men ahyeytehû minnâ fe ahyihî alel islâm",
+    "an": "Allah'ım, bizden yaşattığını İslam üzere yaşat."
+   },
+   {
+    "ar": "وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ",
+    "ok": "ve men teveffeytehû minnâ fe teveffehû alel îmân",
+    "an": "Bizden vefat ettirdiğini iman üzere vefat ettir."
+   }
+  ],
+  "cocuk": "Allah'ım, yaşayanlarımızı da vefat edenlerimizi de bağışla."
+ },
+ {
+  "id": "cenaze-cocuk",
+  "ad": "Çocuk cenazesi duası",
+  "tur": "dua",
+  "ne": "Vefat eden çocuk için cenaze duası olarak okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا",
+    "ok": "Allâhümmec'alhü lenâ feratan",
+    "an": "Allah'ım, onu bizim için önden giden bir karşılayıcı yap."
+   },
+   {
+    "ar": "وَاجْعَلْهُ لَنَا أَجْرًا وَذُخْرًا",
+    "ok": "vec'alhü lenâ ecran ve zuhrâ",
+    "an": "Onu bizim için sevap ve ahiret azığı yap."
+   },
+   {
+    "ar": "وَاجْعَلْهُ لَنَا شَافِعًا مُشَفَّعًا",
+    "ok": "vec'alhü lenâ şâfian müşeffeâ",
+    "an": "Onu bizim için şefaati kabul edilen bir şefaatçi yap."
+   }
+  ],
+  "cocuk": "Allah'ım, onu cennette bizi karşılayanlardan eyle."
+ },
+ {
+  "id": "ezan-duasi",
+  "ad": "Ezan duası",
+  "tur": "dua",
+  "ne": "Ezan bitince okunur.",
+  "satirlar": [
+   {
+    "ar": "اللَّهُمَّ رَبَّ هٰذِهِ الدَّعْوَةِ التَّامَّةِ",
+    "ok": "Allâhümme rabbe hâzihidda'vetittâmmeh",
+    "an": "Ey bu eksiksiz çağrının"
+   },
+   {
+    "ar": "وَالصَّلَاةِ الْقَائِمَةِ",
+    "ok": "vessalâtil kâimeh",
+    "an": "ve kılınacak namazın Rabbi olan Allah'ım,"
+   },
+   {
+    "ar": "آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ",
+    "ok": "âti Muhammedenil vesîlete vel fadîleh",
+    "an": "Muhammed'e vesileyi ve fazileti ver."
+   },
+   {
+    "ar": "وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+    "ok": "veb'ashü makâmen mahmûdenillezî veadteh",
+    "an": "Onu, söz verdiğin övülmüş makama ulaştır."
+   }
+  ],
+  "cocuk": "Allah'ım, Peygamberimize cennetteki en güzel yeri ver."
  }
 ]

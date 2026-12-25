@@ -1,0 +1,508 @@
+{
+ "ozel": [
+  {
+   "id": "cuma",
+   "ad": "Cuma",
+   "ne": "Cuma günü öğle vaktinde camide kılınır; o günün öğle namazının yerine geçer. Kadınlara ve yolculara farz değildir, kılarlarsa geçerlidir.",
+   "b": [
+    {
+     "id": "cuma-s",
+     "ad": "İlk sünnet",
+     "rek": 4,
+     "tur": "sunnet",
+     "niyet": "Niyet ettim Allah rızası için cuma namazının ilk sünnetini kılmaya."
+    },
+    {
+     "id": "cuma-f",
+     "ad": "Farz",
+     "rek": 2,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için cuma namazının farzını kılmaya, uydum imama.",
+     "cemaat": 1,
+     "not_": "Farzdan önce imam hutbe okur. Hutbe sırasında konuşulmaz, dinlenir."
+    },
+    {
+     "id": "cuma-ss",
+     "ad": "Son sünnet",
+     "rek": 4,
+     "tur": "sunnet",
+     "niyet": "Niyet ettim Allah rızası için cuma namazının son sünnetini kılmaya."
+    }
+   ]
+  },
+  {
+   "id": "bayram",
+   "ad": "Bayram",
+   "ne": "Ramazan ve Kurban Bayramı'nın ilk günü, güneş doğduktan yaklaşık 45 dakika sonra cemaatle kılınır. Ezanı ve kameti yoktur, namazdan sonra hutbe okunur.",
+   "b": [
+    {
+     "id": "bayram-r",
+     "ad": "Ramazan Bayramı",
+     "rek": 2,
+     "tur": "bayram",
+     "niyet": "Niyet ettim Allah rızası için Ramazan Bayramı namazını kılmaya, uydum imama.",
+     "cemaat": 1
+    },
+    {
+     "id": "bayram-k",
+     "ad": "Kurban Bayramı",
+     "rek": 2,
+     "tur": "bayram",
+     "niyet": "Niyet ettim Allah rızası için Kurban Bayramı namazını kılmaya, uydum imama.",
+     "cemaat": 1
+    }
+   ]
+  },
+  {
+   "id": "teravih",
+   "ad": "Teravih",
+   "ne": "Ramazan gecelerinde yatsı namazından sonra, vitirden önce kılınır. Toplam yirmi rekâttır.",
+   "b": [
+    {
+     "id": "teravih-2",
+     "ad": "İkişer rekât",
+     "rek": 2,
+     "tur": "sunnet",
+     "niyet": "Niyet ettim Allah rızası için teravih namazını kılmaya.",
+     "say": "2 rekât, 10 kez",
+     "not_": "Bu iki rekât on kez kılınarak yirmi rekât tamamlanır."
+    },
+    {
+     "id": "teravih-4",
+     "ad": "Dörder rekât",
+     "rek": 4,
+     "tur": "gayri",
+     "niyet": "Niyet ettim Allah rızası için teravih namazını kılmaya.",
+     "say": "4 rekât, 5 kez",
+     "not_": "Bu dört rekât beş kez kılınarak yirmi rekât tamamlanır."
+    }
+   ]
+  },
+  {
+   "id": "cenaze-n",
+   "ad": "Cenaze",
+   "ne": "Ayakta, dört tekbirle kılınır. Rükûsu ve secdesi yoktur.",
+   "b": [
+    {
+     "id": "cenaze",
+     "ad": "Cenaze namazı",
+     "rek": 0,
+     "tur": "cenaze",
+     "niyet": "Niyet ettim Allah rızası için hazır olan cenazenin namazını kılmaya, onun için duaya, uydum imama.",
+     "say": "4 tekbir",
+     "not_": "Niyette cenazenin erkek mi, kadın mı, çocuk mu olduğu söylenir."
+    }
+   ]
+  },
+  {
+   "id": "seferi",
+   "ad": "Yolculuk (seferi)",
+   "ne": "En az 90 kilometre uzağa giden ve orada 15 günden az kalacak olan yolcu, dört rekâtlı farzları iki rekât kılar. Sabah, akşam ve vitir kısalmaz.",
+   "b": [
+    {
+     "id": "seferi-ogle",
+     "ad": "Öğlenin farzı",
+     "rek": 2,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için bugünkü öğle namazının farzını seferi olarak kılmaya."
+    },
+    {
+     "id": "seferi-ikindi",
+     "ad": "İkindinin farzı",
+     "rek": 2,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için bugünkü ikindi namazının farzını seferi olarak kılmaya."
+    },
+    {
+     "id": "seferi-yatsi",
+     "ad": "Yatsının farzı",
+     "rek": 2,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için bugünkü yatsı namazının farzını seferi olarak kılmaya."
+    }
+   ]
+  },
+  {
+   "id": "kaza",
+   "ad": "Kaza",
+   "ne": "Vaktinde kılınamayan farzlar ve vitir sonradan kaza edilir. Güneş doğarken, tam tepedeyken ve batarken kılınmaz.",
+   "b": [
+    {
+     "id": "kaza-sabah",
+     "ad": "Sabah",
+     "rek": 2,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son sabah namazının farzını kılmaya."
+    },
+    {
+     "id": "kaza-ogle",
+     "ad": "Öğle",
+     "rek": 4,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son öğle namazının farzını kılmaya."
+    },
+    {
+     "id": "kaza-ikindi",
+     "ad": "İkindi",
+     "rek": 4,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son ikindi namazının farzını kılmaya."
+    },
+    {
+     "id": "kaza-aksam",
+     "ad": "Akşam",
+     "rek": 3,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son akşam namazının farzını kılmaya."
+    },
+    {
+     "id": "kaza-yatsi",
+     "ad": "Yatsı",
+     "rek": 4,
+     "tur": "farz",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son yatsı namazının farzını kılmaya."
+    },
+    {
+     "id": "kaza-vitir",
+     "ad": "Vitir",
+     "rek": 3,
+     "tur": "vitir",
+     "niyet": "Niyet ettim Allah rızası için kazaya kalan son vitir namazını kılmaya."
+    }
+   ]
+  }
+ ],
+ "nafile": [
+  {
+   "id": "teheccud",
+   "ad": "Teheccüd",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için teheccüd namazını kılmaya.",
+   "ne": "Gece, bir miktar uyuduktan sonra imsaktan önce kılınır. En az iki rekâttır, ikişer ikişer artırılabilir."
+  },
+  {
+   "id": "kusluk",
+   "ad": "Kuşluk (duhâ)",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için kuşluk namazını kılmaya.",
+   "ne": "Güneş doğduktan yaklaşık 45 dakika sonra başlar, öğleye yaklaşık 45 dakika kalana kadar kılınır. En az iki rekâttır."
+  },
+  {
+   "id": "evvabin",
+   "ad": "Evvâbîn",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için evvâbîn namazını kılmaya.",
+   "say": "2 rekât, 3 kez",
+   "ne": "Akşam namazından sonra kılınır. Altı rekâttır, ikişer rekât kılınabilir."
+  },
+  {
+   "id": "istihare",
+   "ad": "İstihare",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için istihare namazını kılmaya.",
+   "ne": "Bir işin hayırlı olup olmadığı için Allah'tan yardım istemek üzere kılınır. Namazdan sonra istihare duası edilir."
+  },
+  {
+   "id": "hacet",
+   "ad": "Hacet",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için hacet namazını kılmaya.",
+   "ne": "Bir dileği olan kişi kılar, sonra dileği için dua eder. İki rekâttır, dört rekât da kılınabilir."
+  },
+  {
+   "id": "tovbe",
+   "ad": "Tövbe",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için tövbe namazını kılmaya.",
+   "ne": "Bir günahtan pişman olunca kılınır, ardından Allah'tan bağışlanma dilenir."
+  },
+  {
+   "id": "sukur",
+   "ad": "Şükür",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için şükür namazını kılmaya.",
+   "ne": "Bir nimete kavuşunca ya da bir sıkıntıdan kurtulunca kılınır."
+  },
+  {
+   "id": "mescid",
+   "ad": "Tahiyyetü'l-mescid",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için tahiyyetü'l-mescid namazını kılmaya.",
+   "ne": "Camiye girince, oturmadan önce kılınır. Kerahat vaktinde kılınmaz."
+  },
+  {
+   "id": "abdest-n",
+   "ad": "Abdest namazı",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için abdest namazını kılmaya.",
+   "ne": "Abdest veya gusülden sonra, ıslaklık kurumadan kılınır."
+  },
+  {
+   "id": "yolculuk",
+   "ad": "Yola çıkış ve dönüş",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için yolculuk namazını kılmaya.",
+   "ne": "Yolculuğa çıkarken evde, dönünce mümkünse camide kılınır."
+  },
+  {
+   "id": "tesbih",
+   "ad": "Tesbih",
+   "rek": 4,
+   "tur": "tesbih",
+   "niyet": "Niyet ettim Allah rızası için tesbih namazını kılmaya.",
+   "ne": "Her rekâtta 75, toplam 300 tesbih söylenir. Kerahat vakitleri dışında kılınır."
+  },
+  {
+   "id": "kusuf",
+   "ad": "Güneş tutulması (küsuf)",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için küsuf namazını kılmaya.",
+   "ne": "Güneş tutulurken gündüz cemaatle kılınır, tek başına da kılınabilir. Ezanı, kameti ve hutbesi yoktur; ardından dua edilir."
+  },
+  {
+   "id": "husuf",
+   "ad": "Ay tutulması (husuf)",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için husuf namazını kılmaya.",
+   "ne": "Ay tutulurken gece evde tek başına kılınır, ardından dua edilir."
+  },
+  {
+   "id": "yagmur",
+   "ad": "Yağmur duası namazı",
+   "rek": 2,
+   "tur": "sunnet",
+   "niyet": "Niyet ettim Allah rızası için yağmur duası namazını kılmaya.",
+   "ne": "Kuraklıkta kılınır, ardından yağmur için dua edilir."
+  }
+ ],
+ "bilgi": [
+  {
+   "id": "sartlar",
+   "ad": "Namazın farzları",
+   "ne": "Altısı namazdan önce, altısı namazın içinde",
+   "bolum": [
+    [
+     "Namazdan önce",
+     [
+      "Hadesten taharet: abdest almak, gerekiyorsa gusletmek",
+      "Necasetten taharet: bedenin, elbisenin ve namaz kılınan yerin temiz olması",
+      "Setr-i avret: örtülmesi gereken yerleri örtmek",
+      "İstikbal-i kıble: kıbleye dönmek",
+      "Vakit: namazı kendi vaktinde kılmak",
+      "Niyet: hangi namazı kılacağını kalbinden geçirmek"
+     ]
+    ],
+    [
+     "Namazın içinde",
+     [
+      "İftitah tekbiri: \"Allâhü ekber\" diyerek başlamak",
+      "Kıyam: gücü yetenin ayakta durması",
+      "Kıraat: Kur'an'dan bir miktar okumak",
+      "Rükû: eğilmek",
+      "Secde: her rekâtta iki kez yere kapanmak",
+      "Ka'de-i ahîre: son oturuşta Ettehiyyâtü okuyacak kadar oturmak"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bozanlar",
+   "ad": "Namazı bozanlar",
+   "ne": "Bu durumlarda namaz yeniden kılınır",
+   "bolum": [
+    [
+     "",
+     [
+      "Namazda konuşmak",
+      "Bir şey yemek ya da içmek",
+      "Kendisi duyacak kadar sesli gülmek; yanındakiler duyacak kadar gülmek abdesti de bozar",
+      "Göğsü kıbleden çevirmek",
+      "Dışarıdan bakanın namazda olmadığını sanacağı kadar çok hareket etmek",
+      "Abdestin bozulması",
+      "Örtülmesi gereken yerin açılıp bir rükün süresi açık kalması",
+      "Selam vermek ya da verilen selamı sözle almak",
+      "Ayeti anlamı bozulacak biçimde yanlış okumak",
+      "Bir farzı yapmadan namazı bitirmek"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sehiv",
+   "ad": "Sehiv secdesi",
+   "ne": "Unutunca ya da yanılınca yapılır",
+   "bolum": [
+    [
+     "Ne zaman yapılır?",
+     [
+      "Namazın bir vacibi unutulunca (örneğin ilk oturuş ya da kunut duası)",
+      "Bir farz geciktirilince",
+      "Kaç rekât kıldığında şüphe edip az olanı esas alınca"
+     ]
+    ],
+    [
+     "Nasıl yapılır?",
+     [
+      "Son oturuşta yalnız Ettehiyyâtü oku.",
+      "Sağa ve sola selam ver.",
+      "\"Allâhü ekber\" diyerek iki kez secde yap.",
+      "Yeniden otur; Ettehiyyâtü, Salli, Bârik ve Rabbenâ dualarını oku.",
+      "Sağa ve sola selam vererek namazı bitir."
+     ],
+     1
+    ]
+   ],
+   "not": "Unutulan bir farzsa ve namaz içinde tamamlanmadıysa sehiv secdesi yetmez, namaz yeniden kılınır."
+  },
+  {
+   "id": "cemaat",
+   "ad": "Cemaatle namaz",
+   "ne": "İmama uymak ve sonradan yetişmek",
+   "bolum": [
+    [
+     "İmama uyarken",
+     [
+      "Niyetin sonunda \"uydum imama\" denir.",
+      "Sübhâneke okunur, Fâtiha ve sureyi imam okur, cemaat dinler.",
+      "Rükûdan kalkarken imam \"Semiallâhü limen hamideh\", cemaat \"Rabbenâ lekel hamd\" der.",
+      "İmamdan önce hareket edilmez.",
+      "Tek kişi imamın sağında, birden çok kişi arkasında durur. Kadınlar erkeklerin arkasında saf tutar."
+     ]
+    ],
+    [
+     "Sonradan yetişince",
+     [
+      "İmama rükûda yetişen o rekâta yetişmiş sayılır.",
+      "İmam iki yana selam verince \"Allâhü ekber\" diyerek ayağa kalkılır.",
+      "Kaçırılan rekâtlar Sübhâneke, Fâtiha ve sureyle tamamlanır."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tesbihat",
+   "ad": "Namaz tesbihatı",
+   "ne": "Farzdan ve son sünnetten sonra",
+   "zikir": [
+    [
+     "Estağfirullâh",
+     "أَسْتَغْفِرُ اللّٰهَ",
+     "Allah'tan bağışlanma dilerim.",
+     3
+    ],
+    [
+     "Allâhümme entesselâmü ve minkesselâm. Tebârekte yâ zel celâli vel ikrâm",
+     "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+     "Allah'ım, sen selamsın, esenlik sendendir. Ey yücelik ve ikram sahibi, sen mübareksin.",
+     1
+    ],
+    [
+     "Âyetel Kürsî",
+     "",
+     "Ezbere okunur. Bakara suresinin 255. ayetidir.",
+     1
+    ],
+    [
+     "Sübhânallâh",
+     "سُبْحَانَ اللّٰهِ",
+     "Allah her eksiklikten uzaktır.",
+     33
+    ],
+    [
+     "Elhamdülillâh",
+     "اَلْحَمْدُ لِلّٰهِ",
+     "Hamd Allah'a aittir.",
+     33
+    ],
+    [
+     "Allâhü ekber",
+     "اللّٰهُ أَكْبَرُ",
+     "Allah en büyüktür.",
+     33
+    ],
+    [
+     "Lâ ilâhe illallâhü vahdehû lâ şerîke leh. Lehül mülkü ve lehül hamdü ve hüve alâ külli şey'in kadîr",
+     "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır, O'nun her şeye gücü yeter.",
+     1
+    ]
+   ],
+   "not": "Sonunda eller açılıp dua edilir."
+  },
+  {
+   "id": "ezan",
+   "ad": "Ezan ve kamet",
+   "ne": "Okunuşu ve anlamı",
+   "zikir": [
+    [
+     "Allâhü ekber",
+     "اللّٰهُ أَكْبَرُ",
+     "Allah en büyüktür.",
+     4
+    ],
+    [
+     "Eşhedü en lâ ilâhe illallâh",
+     "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ",
+     "Allah'tan başka ilah olmadığına şahitlik ederim.",
+     2
+    ],
+    [
+     "Eşhedü enne Muhammeden Resûlullâh",
+     "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ",
+     "Muhammed'in Allah'ın elçisi olduğuna şahitlik ederim.",
+     2
+    ],
+    [
+     "Hayye alessalâh",
+     "حَيَّ عَلَى الصَّلَاةِ",
+     "Haydi namaza.",
+     2
+    ],
+    [
+     "Hayye alelfelâh",
+     "حَيَّ عَلَى الْفَلَاحِ",
+     "Haydi kurtuluşa.",
+     2
+    ],
+    [
+     "Essalâtü hayrun minennevm",
+     "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
+     "Namaz uykudan hayırlıdır. Yalnız sabah ezanında söylenir.",
+     2
+    ],
+    [
+     "Kad kâmetissalâh",
+     "قَدْ قَامَتِ الصَّلَاةُ",
+     "Namaz başladı. Yalnız kamette söylenir.",
+     2
+    ],
+    [
+     "Allâhü ekber",
+     "اللّٰهُ أَكْبَرُ",
+     "Allah en büyüktür.",
+     2
+    ],
+    [
+     "Lâ ilâhe illallâh",
+     "لَا إِلٰهَ إِلَّا اللّٰهُ",
+     "Allah'tan başka ilah yoktur.",
+     1
+    ]
+   ],
+   "dua": "ezan-duasi",
+   "not": "Ezanı duyan, söylenenleri içinden tekrar eder; \"Hayye ale\" sözlerinde \"Lâ havle ve lâ kuvvete illâ billâh\" der."
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import { durum, kaydet, sifirla, profilAdi, PROFILLER, profilEkle } from '../sto
 import { el, dugme, ikon, ikonDugme, ust, parca, anahtar, pencere, sor, bildir, git } from '../ui.js';
 import { yuzCiz } from '../illustrations.js';
 import { gorunumUygula, bildirimAyarla, ciz, SURUM } from '../app.js';
-import { dilSecici, hizSecici } from '../player.js';
+import { hizSecici } from '../player.js';
 import { yerPenceresi } from './location.js';
 import { profilSecici } from './onboarding.js';
 
@@ -25,10 +25,10 @@ export default function ayarlar(_, veri) {
     b('Görünüm', parca('Tema', [['acik', 'Açık'], ['koyu', 'Koyu'], ['sistem', 'Cihaza uy']], durum.tema, x => { kaydet({ tema: x }); gorunumUygula(); }),
       el('h3', {}, 'Yazı boyutu'), parca('Yazı boyutu', [['normal', 'Normal'], ['buyuk', 'Büyük'], ['cokbuyuk', 'Çok büyük']], durum.yazi, x => { kaydet({ yazi: x }); gorunumUygula(); })),
     b('Konum', el('p', {}, durum.yer ? [durum.yer.ad, durum.yer.il].filter((x, i, a) => x && a.indexOf(x) === i).join(', ') : 'Henüz seçilmedi'), dugme('Konumu değiştir', () => yerPenceresi(veri), 'btn btn-yan', 'yer')),
-    b('Ses ve hatırlatma', dilSecici(), el('h3', {}, 'Okuma hızı'), hizSecici(),
+    b('Ses ve hatırlatma', el('h3', {}, 'Duaların okunma hızı'), hizSecici(),
       anahtar('Vakit girince hatırlat', durum.bildirim, x => bildirimAyarla(x)), el('p', { class: 'small muted' }, 'Hatırlatma yalnızca Âmin açıkken çalışır.')),
     b('Anlatım', el('p', {}, 'Abdest ve namaz anlatımı Hanefi mezhebine göredir.')),
     b('Bu cihazdaki veriler', dugme('Bütün verileri sil', () => sor('Bütün veriler silinsin mi?', 'Profiller, bahçe, zikirler ve ayarlar silinir. Bu işlem geri alınamaz.', 'Verileri sil', () => { sifirla(); gorunumUygula(); git(''); ciz(); bildir('Veriler silindi'); }), 'btn btn-yan', 'cop')),
-    el('details', { class: 'card' }, el('summary', {}, 'Kaynaklar', ikon('ileri', 20)), el('div', { class: 'stack small muted' }, el('p', {}, 'Vakit ve kıble hesabı: adhan-js (MIT). Kur\'an metni: quranenc.com, quran-json (CC BY-SA 4.0). Kur\'an kıraati: Muhammad Othman Haj Ali, sudanese-reciters-ayah-by-ayah (vakıf kaydı, CC BY-NC-ND 4.0, satılamaz). Dua, tesbih ve Türkçe anlatım sesleri yapay sestir: Supertonic 3 (Supertone). Yer konumları: GeoNames (CC BY 4.0). Yazı tipleri: Plus Jakarta Sans ve Amiri (OFL). Dini günler: Diyanet takvimine göre yayımlanan listeler.'))),
+    el('details', { class: 'card' }, el('summary', {}, 'Kaynaklar', ikon('ileri', 20)), el('div', { class: 'stack small muted' }, el('p', {}, 'Vakit ve kıble hesabı: adhan-js (MIT). Kur\'an metni: quranenc.com, quran-json (CC BY-SA 4.0). Kur\'an kıraati: Muhammad Othman Haj Ali, sudanese-reciters-ayah-by-ayah (vakıf kaydı, CC BY-NC-ND 4.0, satılamaz). Dua kayıtları: Recitation by Muhammad Jumah for OpenDua, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kesilerek kullanıldı. Pusula düzeltmesi: geomagnetism, WMM 2025 (Apache 2.0). Yer konumları: GeoNames (CC BY 4.0). Yazı tipleri: Plus Jakarta Sans ve Amiri (OFL). Dini günler: Diyanet takvimine göre yayımlanan listeler.'))),
     el('p', { class: 'small muted num', style: 'text-align:center' }, `Âmin ${SURUM}`)) };
 }

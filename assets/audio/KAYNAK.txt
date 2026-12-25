@@ -1,6 +1,8 @@
+Bu klasörde yalnızca gerçek insan kayıtları bulunur. Yapay ses kullanılmaz.
 kuran/ : Muhammad Othman Haj Ali kıraati (Hafs). Kaynak: github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah
   Lisans: CC BY-NC-ND 4.0, vakıf kaydı. Ücretsiz kullanılır; satılamaz, ücretli uygulamaya konamaz, değiştirilemez. Dosyalar kaynaktaki hâliyle kopyalandı.
   Dosya adı: sure ve ayet numarası (001002 = Fâtiha 2). 002201, dua kısmının başladığı 3,12. saniyeden çalınır.
-kiz/, erkekcocuk/, kadin/, erkek/ : yapay ses (Supertonic 3, Supertone Inc.). Dua ve tesbihlerin Arapçası ile Türkçe anlatım.
-  Hangi metnin hangi dosya olduğu data/ses.json içindedir. Bir hocanın kaydını koymak için aynı adla mp3 yazmak yeterlidir;
-  sonra sw.js içindeki SESLER adı artırılır (amin-ses-1 yerine amin-ses-2).
+dua/ : Recitation by Muhammad Jumah for OpenDua. Lisans: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Kaynak: https://opendua.hdfund.org/licence/audio/ (ses sürümü 0.0.3). Kayıtlar gerekli yerlerinden kesildi, okunuş değiştirilmedi.
+Bir duanın kaydını eklemek için: mp3 dosyasını buraya koyun, data/ses.json içine "dua kimliği": "klasör/dosya adı" satırını yazın,
+sonra sw.js içindeki SESLER adını artırın (amin-ses-2 yerine amin-ses-3).

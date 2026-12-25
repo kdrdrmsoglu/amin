@@ -1,11 +1,11 @@
-import { durum, profil, kadinMi } from '../storage.js';
+import { profil, kadinMi } from '../storage.js';
 import { el, dugme, ikon, ust, git, bag, uyari } from '../ui.js';
 import { abdestCiz, onYukle } from '../illustrations.js';
-import { sus, tr } from '../audio.js';
-import { calDugmesi } from '../player.js';
+import { sus } from '../audio.js';
+import { calDugmesi, altDugmeler } from '../player.js';
 
 const SEKME = [['adim', 'Abdest'], ['gusul', 'Gusül'], ['teyemmum', 'Teyemmüm'], ['bozanlar', 'Bozanlar']];
-const BESMELE = { dil: 'ar', kuran: '001001' };
+const BESMELE = { dosya: 'kuran/001001', kuran: true };
 const ortala = e => requestAnimationFrame(() => { const s = e.querySelector('[aria-current]'); if (s) e.scrollLeft = s.offsetLeft - e.offsetLeft - (e.clientWidth - s.offsetWidth) / 2; });
 export default function abdest([sekme = 'adim', no], { abdest: V }) {
   const mesh = sekme === 'mesh';
@@ -23,12 +23,11 @@ export default function abdest([sekme = 'adim', no], { abdest: V }) {
   const ek = a.kadin && kadinMi() ? a.kadin : a.g === 'bas' ? null : a.kucuk, git_ = n => git('abdest/adim/' + (n + 1));
   const cizgi = el('div', { class: 'adimlar', role: 'group', 'aria-label': 'Abdest adımları' }, A.map((x, n) => el('button', { type: 'button', class: n < i ? 'oldu' : '', 'aria-label': `${n + 1}. ${x.b}`, 'aria-current': n === i ? 'step' : null, onclick: () => git_(n) }, el('span', {}, n < i ? ikon('tik', 18) : n + 1), el('small', {}, x.b.split(' ')[0]))));
   ortala(cizgi); if (!son) onYukle(tip, 'a-' + A[i + 1].g);
-  const ses = () => [...(durum.dil === 'ar' && a.g === 'niyet' ? [BESMELE] : []), ...tr(a.b + '.', a.t, a.n > 1 && `${a.n} kez.`, ek)];
   return { baslik: `${a.b}, ${i + 1}. adım`, dugum: el('div', { class: 'stack' }, bas, cizgi,
     el('section', { class: 'card adim-kart' }, el('span', { class: 'tag tag-ana rozet num' }, `Adım ${i + 1} / ${A.length}`),
       el('div', { class: 'cizim' }, abdestCiz(tip, a.g)),
       el('h2', {}, a.b), (a.n > 0 || a.farz) && el('p', { class: 'row wrap orta' }, a.n > 0 && el('span', { class: 'tag tag-yesil' }, `${a.n} kez`), a.farz && el('span', { class: 'tag' }, 'Farz')),
       el('p', { class: 'lead' }, a.t), ek && el('p', { class: 'muted' }, ek)),
-    el('div', { class: 'alt-sabit uclu' }, dugme('Geri', () => git_(i - 1), 'btn btn-yan', 'sola', { disabled: i === 0 }), calDugmesi(ses),
+    altDugmeler(dugme('Geri', () => git_(i - 1), 'btn btn-yan', 'sola', { disabled: i === 0 }), a.g === 'niyet' && calDugmesi(() => [BESMELE]),
       son ? dugme('Namaz', () => git('namaz'), 'btn btn-ileri', 'kubbe') : el('button', { type: 'button', class: 'btn btn-ileri', onclick: () => git_(i + 1) }, 'İleri', ikon('saga')))), kapat: sus };
 }
